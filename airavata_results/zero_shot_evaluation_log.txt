@@ -1,0 +1,11 @@
+ZERO_SHOT Evaluation Log
+========================================
+Averaged K-Fold Metrics:
+  F1 Micro: 0.2773 (± 0.0023)
+  F1 Macro: 0.0805 (± 0.0032)
+  Accuracy: 0.2706 (± 0.0020)
+
+Overall Aggregated Metrics:
+  F1 Micro: 0.2773
+  F1 Macro: 0.0805
+  Accuracy: 0.2706

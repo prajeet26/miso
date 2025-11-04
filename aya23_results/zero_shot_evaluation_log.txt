@@ -1,0 +1,23 @@
+ZERO_SHOT Evaluation Log
+========================================
+
+Fold 1:
+  F1 Micro: 0.0877
+  F1 Macro: 0.0929
+  Accuracy: 0.0857
+
+Fold 2:
+  F1 Micro: 0.0934
+  F1 Macro: 0.0944
+  Accuracy: 0.0910
+
+Fold 3:
+  F1 Micro: 0.1113
+  F1 Macro: 0.1343
+  Accuracy: 0.1086
+
+Overall Results:
+========================================
+  F1 Micro: 0.0975
+  F1 Macro: 0.1078
+  Accuracy: 0.0951

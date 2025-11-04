@@ -1,0 +1,11 @@
+FEW_SHOT_REASONING Evaluation Log
+========================================
+Averaged K-Fold Metrics:
+  F1 Micro: 0.0556 (± 0.0101)
+  F1 Macro: 0.0489 (± 0.0083)
+  Accuracy: 0.0542 (± 0.0099)
+
+Overall Aggregated Metrics:
+  F1 Micro: 0.0556
+  F1 Macro: 0.0491
+  Accuracy: 0.0542
